@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="ayarP" location="F:/SagarV/ayarP" platform="F:/SagarV/kr260/export/kr260/kr260.xpfm" platformUID="xilinx:::0.0(custom)" systemProject="ayarP_system" sysConfig="kr260" runtime="C/C++" cpu="freertos10_xilinx_domain" cpuInstance="ps7_cortexa9_0" os="freertos10_xilinx" mssSignature="75b9df3b44974ecffc7acc6916b4ed30">
+  <configuration name="Debug" id="xilinx.gnu.armv7.exe.debug.592368743">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.armv7.exe.release.1100735748" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="freertos_lwip_echo_server" hasBspSettings="true"/>
+</sdkproject:SdkProject>

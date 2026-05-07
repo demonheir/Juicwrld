@@ -1,0 +1,22 @@
+# Vitis
+Debug/
+Release/
+.sdk/
+.metadata/
+RemoteSystemsTempFiles/
+
+# Vivado
+.cache/
+.hw/
+.ip_user_files/
+.sim/
+.Xil/
+*.jou
+*.log
+*.str
+
+# Generated
+*.o
+*.elf
+*.bin/Debug/
+/Release/
